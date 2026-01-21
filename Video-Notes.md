@@ -24,7 +24,7 @@ iface eth0 inet static
     gateway 192.168.100.1
     netmask 255.255.255.0
 ```
-#### Static configuration in CentOS
+### Static configuration in CentOS, Video 19
 * Same concept, different path, located at /etc/sysconfig/network-scripts
 * Located in the directory are multiple different files for different interfaces
 * Configuration files creates only during install. If you add new NIC after install, you should create file manually or configure NIC trough Network Manager, it would create file.
