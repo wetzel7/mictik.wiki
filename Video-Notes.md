@@ -33,3 +33,6 @@ iface eth0 inet static
 (example below)
 
 <img width="438" height="379" alt="{101EC5B1-BD49-4AA4-8816-1403DD08BC74}" src="https://github.com/user-attachments/assets/3a1a47bd-1de8-4286-91d5-b92f796fa01b" />
+
+* Once changed, some settings require a restart. you can accomplish this using sudo systemctl restart (service, maybe in this case NetworkManager) and to check the status in one line you would add && sudo systemctl status (service) 
+### Statis configuration in ubuntu with netplan, Video 20
