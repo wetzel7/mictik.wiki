@@ -1,0 +1,26 @@
+### Intro to services, Video 16
+1. WHat does the service do?
+> What's the purpose, What's the nature, what's it about?
+2. What are the important files?
+> most services have config files, where are they? are there multiple? does it matter by user? is there a copy?
+3. Does the service require a restart?
+> for changes to take effect, does it? how do you restart it and not the whole computer? Are there other services that need a restart? is it running by default?
+### Exploring Network Configuration, Video 17
+* Consider depreciated/changed commands, is it available on the competition machines, is it under a different alias, does it exist at all? 
+* Speaks on interfaces and in and out of networking using interfaces
+* Speaks on differences between ip a and ifconfig specifically, and even outputs being different based on OS
+### Static Configuration in Kali with Interface File, Video 18
+1. Stored at /etc/network/interfaces (text file, cd to /etc/network/ to then run cat for the file or text editor right into it
+> file should have information in it already, looking like below (maybe who knows)
+
+<img width="206" height="69" alt="{530BC722-379A-4AA7-928A-D623F71F2387}" src="https://github.com/user-attachments/assets/8ba8aa7e-4bc6-4159-90bf-0276360fefd8" />
+
+> will need sudo to edit it
+2. Typical setup for manually adding interfaces looks like below (example)
+```
+auto eth0
+iface eth0 inet static
+    address 192.168.100.50
+    gateway 192.168.100.1
+    netmask 255.255.255.0
+```
