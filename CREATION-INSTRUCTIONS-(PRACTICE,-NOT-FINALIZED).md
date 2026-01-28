@@ -9,6 +9,9 @@ Em0 - Exterior
 Em1 - Outside
 ```
 
+2. Set Exterior box Interfaces
+
+
 ### NOTES
 
 /ip address print 
