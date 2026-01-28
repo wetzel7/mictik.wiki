@@ -1,5 +1,13 @@
-1. 
+1. Set INTERNAL and EXTERNAL boxes adapters 
+```
+INTERNAL ROUTER
+Em0 - Interior
+Em1 - Exterior
 
+EXTERIOR ROUTER
+Em0 - Exterior
+Em1 - Outside
+```
 
 ### NOTES
 
