@@ -1,4 +1,4 @@
-1. Set INTERNAL and EXTERNAL boxes adapters 
+1. Set INTERNAL and EXTERNAL boxes adapters in proxmox
 ```
 INTERNAL ROUTER
 Em0 - Interior
