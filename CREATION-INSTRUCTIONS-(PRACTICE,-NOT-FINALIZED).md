@@ -17,7 +17,9 @@ Em1 - Outside
 ```
 4. Web Config Setup
 ```
-
+Change gateway to specifications on exterior (178.18.13.t side)(t will be given in comp supposedly) (gateway will be hackathon router preset for us?)
+Enable bridging all lan ports(?) and NAT
+apply config
 ```
 
 ### NOTES
