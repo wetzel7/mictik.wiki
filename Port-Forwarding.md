@@ -31,5 +31,11 @@
 ### mikrotik
 - go to website 172.x.x.x:8080 log in 
 - under quick edit ethernet, change gateway 172.x.x.x
+- scroll down and turn on "NAT"
+- then click "Port Mapping"
+- once in port mapping select new
+- port 80, ip address 192.168.x.x, to port 80
+
+
 
 
