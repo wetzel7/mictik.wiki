@@ -1,1 +1,39 @@
-e
+1. 
+
+
+### NOTES
+
+/ip address print 
+
+(Prints address of mictik router)
+
+/interface print
+
+(Lists all interfaces and details of hardware (net0 and net1 in proxmox)
+
+/ip address add address=[0.0.0.0/00](http://0.0.0.0/00) interface=____
+
+(Adds address to interface, interface should be one of the listeds with /interface print, not proxmox hardware name)
+
+/ping 0.0.0.0 (self explanatory (hopefully))
+
+
+ROUTING!!
+
+
+Yaml files in Ubuntu for IP stuff (mentioned previously, see Ubuntu routing video)
+
+
+Bringing website online, not really us but 
+
+Sudo systemctl restart apache2 && sudo systemctl status apache2
+
+
+web interface for mictik 
+
+
+Whatever website ip is 
+
+Ip:8080 
+
+Whatever password is on router is same for web interface
