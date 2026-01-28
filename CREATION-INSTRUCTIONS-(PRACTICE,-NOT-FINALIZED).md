@@ -9,10 +9,20 @@ Em0 - Exterior
 Em1 - Outside
 ```
 
-2. Set Exterior box Interfaces
+2. Change default passwords (reference sheet)
+3. Set interface IPs (see interfaces with /Interface Print)
+```
+/ip address add address=xxx.xx.x.x/xx interface=ether(x)
+/ip dhcp-client add interface=ether(x) disabled=no (to enable dhcp client on interface)
+```
+4. Web Config Setup
+```
 
+```
 
 ### NOTES
+
+how to enable interface to get dhcp /ip dhcp-client add interface=ether(x) disabled=no
 
 /ip address print 
 
